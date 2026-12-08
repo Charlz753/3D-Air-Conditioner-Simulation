@@ -1,0 +1,95 @@
+{
+  "hash": "37f3aa88",
+  "browserHash": "e564c4ad",
+  "optimized": {
+    "react/jsx-runtime": {
+      "src": "../../react/jsx-runtime.js",
+      "file": "react_jsx-runtime.js",
+      "fileHash": "17cb0d8e",
+      "needsInterop": true
+    },
+    "react/jsx-dev-runtime": {
+      "src": "../../react/jsx-dev-runtime.js",
+      "file": "react_jsx-dev-runtime.js",
+      "fileHash": "62f03d49",
+      "needsInterop": true
+    },
+    "react": {
+      "src": "../../react/index.js",
+      "file": "react.js",
+      "fileHash": "5dfdbe98",
+      "needsInterop": true
+    },
+    "react-dom/client": {
+      "src": "../../react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "558fddd2",
+      "needsInterop": true
+    },
+    "react-router-dom": {
+      "src": "../../react-router-dom/dist/index.js",
+      "file": "react-router-dom.js",
+      "fileHash": "9283506d",
+      "needsInterop": false
+    },
+    "@react-three/drei": {
+      "src": "../../@react-three/drei/index.js",
+      "file": "@react-three_drei.js",
+      "fileHash": "4a230cb8",
+      "needsInterop": false
+    },
+    "@react-three/fiber": {
+      "src": "../../@react-three/fiber/dist/react-three-fiber.esm.js",
+      "file": "@react-three_fiber.js",
+      "fileHash": "6ff6842a",
+      "needsInterop": false
+    },
+    "three-stdlib": {
+      "src": "../../three-stdlib/index.js",
+      "file": "three-stdlib.js",
+      "fileHash": "eff4ff8a",
+      "needsInterop": false
+    },
+    "three": {
+      "src": "../../three/build/three.module.js",
+      "file": "three.js",
+      "fileHash": "e0443503",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "hls-D2FFXEHQ": {
+      "file": "hls-D2FFXEHQ.js"
+    },
+    "vision_bundle-PVMMCDFV": {
+      "file": "vision_bundle-PVMMCDFV.js"
+    },
+    "chunk-DJX4WJMJ": {
+      "file": "chunk-DJX4WJMJ.js"
+    },
+    "chunk-DJSDJZRG": {
+      "file": "chunk-DJSDJZRG.js"
+    },
+    "chunk-HAURAEDI": {
+      "file": "chunk-HAURAEDI.js"
+    },
+    "chunk-76XXSHV5": {
+      "file": "chunk-76XXSHV5.js"
+    },
+    "chunk-5JZQX5ZE": {
+      "file": "chunk-5JZQX5ZE.js"
+    },
+    "chunk-BFX2ACLL": {
+      "file": "chunk-BFX2ACLL.js"
+    },
+    "chunk-DCGDWPMX": {
+      "file": "chunk-DCGDWPMX.js"
+    },
+    "chunk-5EEYUB4C": {
+      "file": "chunk-5EEYUB4C.js"
+    },
+    "chunk-IN47U6CF": {
+      "file": "chunk-IN47U6CF.js"
+    }
+  }
+}
